@@ -3,7 +3,7 @@
 ---
 
 ## Summary
-Umbriel is a spectral being who’s existed at many instances throughout the history of Wyrd. His existences are usually quite ephemeral, consisting of him fading in and out of the world for short periods. He takes the form of a boy, visually around 20. Despite being somewhat supernatural and borderline divine, he’s prone to fits and is quite emotional. 
+Umbriel is a being with two clashing energies within him. The first, his originator, is the Umbra, a timeless being of void that inhabits Umbriel’s soul. But combatting the darkness of the Umbra is the energy of the goddess [[Silva\|Silva]], she offered up her own power in order to effectively cancel out the Umbra so that Umbriel can have a regular human soul. But, do to those clashing energies, Umbriel is unable to inhabit regular human bodies without destroying them, so instead, he’s forced to incarnate through Vessels. But these incarnations are ephemeral and scattered across the history of the world of Wyrd
 
 ## Appearance
 Umbriel by default wears white baggy sarouel pants, an off light blue blouse v neck and short kimono sleeves, a deep blue sash around his waist that ties in the back. For accessories he has a single pendant with a Lotus flower. His light silver hair is long, falling to a bit past his shoulders and he usually keeps it in a waterfall braid. His has heterochromia, his right eye being a dark blue while his left is light gray with what appear to be flecks of gold. 
