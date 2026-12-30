@@ -5,9 +5,9 @@
 This holds all the links to relevant pages separated into categories
 
 [[To do and Overview\|To do and Overview]]
-### Main Characters
+### Characters
 [[Umbriel\|Umbriel]]
-
+[[Silva\|Silva]]
 ### Lists
-[[Magic Objects/List—Magic Objects\|List—Magic Objects]]
+[[Magic Objects/Magic Objects\|Magic Objects]]
 [[Patrons\|Patrons]]
