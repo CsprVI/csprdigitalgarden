@@ -14,7 +14,7 @@
       ],
       "settings": {
         "provider": "goatcounter",
-        "siteId": "<script data-goatcounter=\"https://csprvi",
+        "siteId": "https://csprvi",
         "scriptUrl": ""
       }
     }
