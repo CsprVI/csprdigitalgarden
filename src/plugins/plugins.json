@@ -13,8 +13,8 @@
         "src/plugins/analytics/templates/snippet.njk"
       ],
       "settings": {
-        "provider": "goatcounter",
-        "siteId": "https://csprvi",
+        "provider": "umami",
+        "siteId": "<script defer src=\"https://cloud.umami.is/script.js\" data-website-id=\"73e927ff-54a7-462e-b6a7-51fb0d225af6\"></script>",
         "scriptUrl": ""
       }
     }
