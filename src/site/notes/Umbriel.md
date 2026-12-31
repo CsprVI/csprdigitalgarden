@@ -2,7 +2,6 @@
 {"dg-publish":true,"permalink":"/umbriel/","tags":["Character","OC"],"dg-note-properties":{"tags":["Character","OC"],"Pronunciation":"/ˈʌm.brə.riː.ɛl/ (Um-bree-el)"}}
 ---
 
-[[Patrons\| test]]
 ## Summary
 Umbriel is a being with two clashing energies within him. The first, his originator, is the Umbra, a timeless being of void that inhabits Umbriel’s soul. But combatting the darkness of the Umbra is the energy of the goddess [[Silva\|Silva]], she offered up her own power in order to effectively cancel out the Umbra so that Umbriel can have a regular human soul. But, do to those clashing energies, Umbriel is unable to inhabit regular human bodies without destroying them, so instead, he’s forced to incarnate through Vessels. But these incarnations are ephemeral and scattered across the history of the world of Wyrd
 
